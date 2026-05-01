@@ -1,0 +1,8 @@
+version: '3.9'
+services:
+  queueserver:
+    build: .
+    container_name: queueserver
+    ports:
+      - "7272:8183"
+    restart: unless-stopped
